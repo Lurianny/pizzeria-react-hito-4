@@ -1,0 +1,285 @@
+/* Estilos Generales */
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background-color: #f0f0f0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #1a73e8;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  margin-left: 1rem;
+}
+
+/* Header (para Home) */
+.header {
+  background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=2070&auto=format&fit=crop&ixlib-rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 5rem 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.header h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+/* Galería de Pizzas (para Home) */
+.pizza-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Card de Pizza */
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h2 {
+  text-align: center;
+  text-transform: capitalize;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+  margin: 1rem;
+}
+
+.card-ingredients {
+  padding: 0 1rem;
+  flex-grow: 1;
+}
+
+.card-ingredients ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card-ingredients li {
+  margin-bottom: 0.3rem;
+}
+
+.card-footer {
+  padding: 1rem;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-footer h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.card-buttons button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-details {
+  background-color: #28a745;
+}
+
+.btn-add {
+  background-color: #dc3545;
+}
+
+/* Estilos para la Vista del Carrito */
+.cart-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.cart-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cart-item-info img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.cart-item-info h4 {
+  margin: 0;
+  text-transform: capitalize;
+}
+
+.cart-item-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cart-item-controls h4 {
+  margin: 0;
+  width: 100px;
+  text-align: right;
+}
+
+.cart-item-controls button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ddd;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.cart-item-controls span {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.cart-total {
+  text-align: right;
+  margin-top: 2rem;
+  font-size: 1.8rem;
+}
+
+.btn-pay {
+  display: block;
+  width: 150px;
+  margin-left: auto;
+  margin-top: 1rem;
+  padding: 0.8rem;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+/* Estilos para la Vista del Carrito */
+
+.cart-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #fff;
+}
+
+.cart-items {
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* --- ¡AQUÍ ESTÁ LA MAGIA PARA LAS IMÁGENES! --- */
+.cart-item-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover; /* Esto evita que la imagen se deforme */
+  border-radius: 5px;
+  margin-right: 1rem;
+}
+/* --------------------------------------------- */
+
+.cart-item-name {
+  flex-grow: 1; /* Hace que el nombre ocupe el espacio disponible */
+  text-transform: capitalize;
+  font-size: 1.1rem;
+}
+
+.cart-item-price {
+  font-weight: bold;
+  min-width: 100px;
+  text-align: right;
+  font-size: 1.1rem;
+}
+
+.cart-item-controls {
+  display: flex;
+  align-items: center;
+  margin: 0 1rem;
+}
+
+.cart-total {
+  text-align: right;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-pay {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.2rem;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-pay:hover {
+  background-color: #218838;
+}

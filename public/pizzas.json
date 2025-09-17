@@ -1,0 +1,50 @@
+[
+  {
+    "id": "P001",
+    "name": "Napolitana",
+    "desc": "La clásica pizza napolitana con los más frescos ingredientes.",
+    "img": "/assets/img/napolitana.jpg",
+    "ingredients": ["mozzarella", "tomates", "jamón", "orégano"],
+    "price": 5950
+  },
+  {
+    "id": "P002",
+    "name": "Española",
+    "desc": "La deliciosa pizza española con una increíble mezcla de sabores.",
+    "img": "/assets/img/espanola.jpg",
+    "ingredients": ["mozzarella", "chorizo", "pimentón", "aceitunas"],
+    "price": 7250
+  },
+  {
+    "id": "P003",
+    "name": "Salame",
+    "desc": "La pizza de salame para los amantes del sabor intenso.",
+    "img": "/assets/img/salame.jpg",
+    "ingredients": ["mozzarella", "salame", "orégano"],
+    "price": 5990
+  },
+  {
+    "id": "P004",
+    "name": "4 Quesos",
+    "desc": "Una exquisita pizza para los amantes del queso.",
+    "img": "/assets/img/cuatro-quesos.jpg",
+    "ingredients": ["mozzarella", "gorgonzola", "parmesano", "provolone"],
+    "price": 7950
+  },
+  {
+    "id": "P005",
+    "name": "Vegetariana",
+    "desc": "La opción ideal para quienes prefieren vegetales frescos.",
+    "img": "/assets/img/vegetariana.jpg",
+    "ingredients": ["mozzarella", "champiñones", "pimentón", "cebolla"],
+    "price": 6850
+  },
+  {
+    "id": "P006",
+    "name": "Hawaiana",
+    "desc": "La controversial pero deliciosa pizza con piña.",
+    "img": "/assets/img/hawaiana.jpg",
+    "ingredients": ["mozzarella", "jamón", "piña"],
+    "price": 6500
+  }
+]
